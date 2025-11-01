@@ -1,0 +1,27 @@
+activity_factors:
+  sedentary: 1.2
+  light: 1.375
+  moderate: 1.55
+  active: 1.725
+  very_active: 1.9
+
+goals:
+  lose: -0.15   # -15% calories
+  maintain: 0.0
+  gain: 0.15    # +15% calories
+
+macro_templates:
+  lose:
+    protein_pct: 0.30
+    fat_pct: 0.25
+    carb_pct: 0.45
+  maintain:
+    protein_pct: 0.25
+    fat_pct: 0.30
+    carb_pct: 0.45
+  gain:
+    protein_pct: 0.22
+    fat_pct: 0.30
+    carb_pct: 0.48
+
+default_meals: [breakfast, lunch, dinner, snack]
